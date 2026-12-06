@@ -1,7 +1,7 @@
 # EmuOrbit Neo Geo MVS core
 
 This tree contains the source for the ARM64 Neo Geo MVS Libretro core shipped by EmuOrbit.
-The pinned upstream is [libretro/mame at cbcc8281](https://github.com/libretro/mame/tree/cbcc82810e126c0fdb6fbae4ecef66bf71ff3dde), MAME 0.289. The upstream license notices and COPYING are preserved.
+The pinned upstream is [libretro/mame at cbcc8281](https://github.com/libretro/mame/tree/cbcc82810e126c0fdb6fbae4ecef66bf71ff3dde), MAME 0.289. MAME as a whole is distributed under GNU GPL version 2 under the upstream COPYING notice. Individual files retain their own licenses.
 
 The EmuOrbit change in src/osd/modules/input/input_retro.cpp fixes the four cabinet buttons to a consistent A/B/C/D layout across Neo Geo games. The filter in emuorbit/mvs.flt selects the Neo Geo MVS drivers. The build script applies the same change when building from the upstream archive.
 
@@ -12,4 +12,4 @@ Reproduce on Windows using Android NDK 29.0.14206865, Git for Windows (usr/bin),
 Binary: libemuorbit_neogeomvs.so
 SHA-256: a8933bb06049824f28fe5d97d013aebb6d75d09281471741b47a7bf19d016c87
 
-The build recipe and filter are supplied under GPL-2.0-or-later. The source release contains no EmuOrbit application code, game ZIPs, or BIOS ZIPs.
+The `emuorbit/` build recipe and filter are supplied under GPL-2.0-or-later. The source release contains no EmuOrbit application code, game ZIPs, or BIOS ZIPs.
