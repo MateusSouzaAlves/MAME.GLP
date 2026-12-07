@@ -230,15 +230,8 @@ void Input_Binding(running_machine &machine)
    button_mapping[4] = RETROPAD_L;
    button_mapping[5] = RETROPAD_R;
 
-   // EmuOrbit MVS cabinet layout
-   if (core_filename_extract_base(machine.system().type.source(), true) == "neogeo")
-   {
-      button_mapping[0] = RETROPAD_Y;
-      button_mapping[1] = RETROPAD_B;
-      button_mapping[2] = RETROPAD_X;
-      button_mapping[3] = RETROPAD_A;
-      return;
-   }
+   // EmuOrbit CPS cabinet layout
+   return;
 
    if (
          !core_stricmp(machine.system().name, "avengrgs")   ||
